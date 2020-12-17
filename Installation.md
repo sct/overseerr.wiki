@@ -6,8 +6,9 @@ After running Overseerr for the first time, configure it by visiting the web UI 
 ### Operating Systems:
 
 * [Docker](#docker)
-* [Windows](#windows)
+* [Unraid](#unraid)
 * [FreeBSD / FreeNAS](#freebsd--freenas)
+* [Windows](#windows)
 * [ArchLinux](#archlinux) (Third party)
 
 
@@ -23,9 +24,18 @@ docker run -d \
   sctx/overseerr
 ```
 
+## Unraid
+
+1. Ensure you have the **Community Applications** plugin installed.
+2. Inside the **Communtiy Applications** app store, search for **Overseerr**.
+3. Click the **Install Button**.
+4. On the following **Add Container** screen, make changes to the **Host Port** and **Host Path 1**(Appdata) as needed.
+5. Click apply and access "Overseerr" at your `<ServerIP:HostPort>` in a web browser.
+
+
 
 ## Windows
-Docker for windows must be installed and WSL2 must all be enabled to be able to run the command below. 
+Docker for windows must be installed and WSL2 must be enabled to be able to run the command below. 
 
 Please refer to the [docker for windows documentation](https://docs.docker.com/docker-for-windows/) for installation.
 
