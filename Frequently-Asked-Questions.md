@@ -27,4 +27,4 @@
 **A:** it is recommended that you you use a 3rd party updating mechanism for docker such as [Ouroboros](https://github.com/pyouroboros/ouroboros) or [Watchtower](https://github.com/containrrr/watchtower)
 
 #### <a id="general-q5">Q:</a> Help! My request still shows unavailable even though it's in Plex!?!
-**A:** Overseerr only supports the new Plex Movie Agent. Please verify that your library is using the new agent.
+**A:** Overseerr only supports the new Plex Movie agent. Please verify that your library is using the new agent.
