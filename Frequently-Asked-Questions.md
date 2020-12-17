@@ -8,6 +8,7 @@
 * [I receive 409 or 400 errors when requesting a movie or tv show!](#general-q4)
 * [How do I keep Overseerr up-to-date?](#general-q5)
 * [Help! My request still shows unavailable even though it shows up in plex!?!](#general-q6)
+* [Is is possible to set user roles in Overseerr?](#general-q7)
 
 ### General
 
@@ -28,3 +29,6 @@
 
 #### <a id="general-q6">Q:</a> Help! My request still shows unavailable even though it's in Plex!?!
 **A:** Overseerr only supports the new Plex Movie agent. Please verify that your library is using the new agent.
+
+#### <a id="general-q6">Q:</a> Is is possible to set user roles in Overseerr?
+**A:** Unfortunately, this is not possible today. It is planned!
