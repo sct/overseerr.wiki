@@ -30,5 +30,5 @@
 #### <a id="general-q6">Q:</a> Help! My request still shows unavailable even though it's in Plex!?!
 **A:** Overseerr only supports the new Plex Movie agent. Please verify that your library is using the new agent.
 
-#### <a id="general-q6">Q:</a> Is is possible to set user roles in Overseerr?
+#### <a id="general-q7">Q:</a> Is is possible to set user roles in Overseerr?
 **A:** Unfortunately, this is not possible today. It is planned!
