@@ -5,7 +5,7 @@
 * [Why can't I see all my Plex users?](#general-q1)
 * [Why does a request still say unavailable?](#general-q2)
 * [I requested a movie and radarr did not search for it!](#general-q3)
-* [I receive 409 conflict errors when requesting a movie!](#general-q4)
+* [I receive 409 or 400 errors when requesting a movie!](#general-q4)
 * [How do I keep Overseerr up-to-date?](#general-q5)
 * [Help! My request still shows unavailable even though it shows up in plex!?!](#general-q6)
 
@@ -20,7 +20,7 @@
 #### <a id="general-q3">Q:</a> I requested a movie and radarr did not search for it!
 **A:** Check your minimum availability in radarr. When an item is added but not available yet no search will be preformed. 
 
-#### <a id="general-q4">Q:</a> I receive 409 conflict errors when requesting a movie!
+#### <a id="general-q4">Q:</a> I receive 409 or 400 errors when requesting a movie!
 **A:** Verify your are running radarr v3. Overseerr was developed on v3 and is not backward compatible.  
 
 #### <a id="general-q5">Q:</a> How do I keep Overseerr up-to-date?
