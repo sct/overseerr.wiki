@@ -26,5 +26,5 @@
 #### <a id="general-q5">Q:</a> How do I keep Overseerr up-to-date?
 **A:** it is recommended that you you use a 3rd party updating mechanism for docker such as [Ouroboros](https://github.com/pyouroboros/ouroboros) or [Watchtower](https://github.com/containrrr/watchtower)
 
-#### <a id="general-q5">Q:</a> Help! My request still shows unavailable even though it's in Plex!?!
+#### <a id="general-q6">Q:</a> Help! My request still shows unavailable even though it's in Plex!?!
 **A:** Overseerr only supports the new Plex Movie agent. Please verify that your library is using the new agent.
