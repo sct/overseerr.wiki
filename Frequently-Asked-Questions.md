@@ -1,4 +1,4 @@
-**If you can't find a solution here, please ask on [Discord](https://discord.gg/PkCWJSeCk7).Please do not post questions on the GitHub issues tracker.**
+**If you can't find a solution here, please ask on [Discord](https://discord.gg/PkCWJSeCk7). Please do not post questions on the GitHub issues tracker.**
 
 ## General
 
