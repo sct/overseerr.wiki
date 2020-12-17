@@ -7,6 +7,7 @@
 * [I requested a movie and radarr did not search for it!](#general-q3)
 * [I receive 409 conflict errors when requesting a movie!](#general-q4)
 * [How do I keep Overseerr up-to-date?](#general-q5)
+* [Help! My request still shows unavailable even though it shows up in plex!?!](#general-q6)
 
 ### General
 
@@ -24,3 +25,6 @@
 
 #### <a id="general-q5">Q:</a> How do I keep Overseerr up-to-date?
 **A:** it is recommended that you you use a 3rd party updating mechanism for docker such as [Ouroboros](https://github.com/pyouroboros/ouroboros) or [Watchtower](https://github.com/containrrr/watchtower)
+
+#### <a id="general-q5">Q:</a> Help! My request still shows unavailable even though it's in Plex!?!
+**A:** Overseerr only supports the new Plex Movie Agent. Please verify that your library is using the new agent.
