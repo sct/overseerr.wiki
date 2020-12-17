@@ -29,4 +29,4 @@ First you will need to gather your logs from the install directory.
 
 1. Collect the log file from `<Overseeerr-install-directory>/logs/overseerr.log` 
 1. Open the log file and **upload the text** by going to [gist.github.com](https://gist.github.com/) and creating a new secret Gist of the contents.
-1. **Share the link** with support [Discord](https://discord.gg/PkCWJSeCk7) by copying the URL of the page.
+1. **Share the link** with support in [Discord](https://discord.gg/PkCWJSeCk7) by copying the URL of the page.
