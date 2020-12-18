@@ -7,12 +7,12 @@
 ### LE/SWAG
 
 #### Subdomain
-Place in the `site-confs` folder
+Place in the `proxy-confs` folder as `overseerr.subdomain.conf`
 
 ```
 server {
-    listen 443 ssl;
-    listen [::]:443 ssl;
+    listen 443 ssl http2;
+    listen [::]:443 ssl http2;
 
     server_name overseerr.*;
 
@@ -25,14 +25,15 @@ server {
         include /config/nginx/proxy.conf;
         resolver 127.0.0.11 valid=30s;
         set $upstream_app overseerr;
-        set $upstream_port 3000;
+        set $upstream_port 5055;
         set $upstream_proto http;
-        proxy_pass http://$upstream_app:3000;
+        proxy_pass $upstream_proto://$upstream_app:$upstream_port;
 
     }
 
 }
 ```
+
 ### Traefik (v2)
 Add the labels to the Overseerr service in your `docker-compose` file. A basic example for a `docker-compose` file using Traefik can be found [here](https://doc.traefik.io/traefik/user-guides/docker-compose/basic-example/).
 
