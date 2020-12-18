@@ -5,6 +5,7 @@
 * [I receive 409 or 400 errors when requesting a movie or tv show!](#general-q1)
 * [How do I keep Overseerr up-to-date?](#general-q2)
 * [How can I access Overseerr outside my home network?](#general-q3)
+* [Overseerr is amazing! But it is not translated in my language yet! Can I help with translations?](#general-4)
 
 ## User Management
 * [Why can't I see all my Plex users?](#user-q1)
@@ -31,6 +32,9 @@
 The more advanced and most preferred method (and more secure if you use SSL) is to set up a web server with NGINX/Apache, and use a reverse proxy to access Overseerr. You can lookup many guides on the internet to find out how to do this. There are several reverse proxy config examples located [here](https://github.com/sct/overseerr/wiki/Reverse-Proxy-Examples). 
 
 The most secure method, but also the most inconvenient, is to set up a VPN tunnel to your home server, then you can access Overseerr as if it is on a local network via `http://LOCAL-IP-ADDRESS:5055`.
+
+#### <a id="general-q1">Q:</a> Overseerr is amazing! But it is not translated in my language yet! Can I help with translations?
+**A:** You sure can! We are using Weblate for translations! Check it out [here](https://hosted.weblate.org/engage/overseerr/). If your language is not listed please open an [enhancement request in issues](https://github.com/sct/overseerr/issues/new/choose).
 
 ### User Management
 
