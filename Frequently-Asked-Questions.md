@@ -7,8 +7,8 @@
 * [How can I access Overseerr outside my home network?](#general-q3)
 
 ## User Management
-* [Why can't I see all my Plex users?](#usermanagement-q1)
-* [Is is possible to set user roles in Overseerr?](#usermanagement-q2)
+* [Why can't I see all my Plex users?](#user-q1)
+* [Is is possible to set user roles in Overseerr?](#user-q2)
 
 ## Requests
 
@@ -34,10 +34,10 @@ The most secure method, but also the most inconvenient, is to set up a VPN tunne
 
 ### User Management
 
-#### <a id="usermangement-q1">Q:</a> Why can't I see all my Plex users?
+#### <a id="user-q1">Q:</a> Why can't I see all my Plex users?
 **A:** Users only appear _after_ they have authenticated with their Plex credentials for the first time. Local users cannot be created at this time.
 
-#### <a id="usermangement-q2">Q:</a> Is is possible to set user roles in Overseerr?
+#### <a id="user-q2">Q:</a> Is is possible to set user roles in Overseerr?
 **A:** Unfortunately, this is not possible today. It is planned!
 
 ### Requests
