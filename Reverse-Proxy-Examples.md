@@ -1,3 +1,5 @@
+## Note: Base URLs cannot be configured in Overseerr. With this limitation, only subdomain configurations are supported. 
+
 ## Reverse Proxies:
 
 * [LE/SWAG](#leswag)
@@ -52,7 +54,7 @@ labels:
   - "traefik.http.routers.overseerr-rtr.tls=true"
   ## HTTP Services
   - "traefik.http.routers.overseerr-rtr.service=overseerr-svc"
-  - "traefik.http.services.overseerr-svc.loadbalancer.server.port=3000"
+  - "traefik.http.services.overseerr-svc.loadbalancer.server.port=5055"
 ```
 
 
