@@ -4,6 +4,7 @@
 
 * [I receive 409 or 400 errors when requesting a movie or tv show!](#general-q1)
 * [How do I keep Overseerr up-to-date?](#general-q2)
+* [How can I access Overseerr outside my home network?](#general-q3)
 
 ## User Management
 * [Why can't I see all my Plex users?](#usermanagement-q1)
@@ -23,6 +24,9 @@
 
 #### <a id="general-q2">Q:</a> How do I keep Overseerr up-to-date?
 **A:** It is recommended that you you use a 3rd party updating mechanism for docker such as [Ouroboros](https://github.com/pyouroboros/ouroboros) or [Watchtower](https://github.com/containrrr/watchtower)
+
+#### <a id="general-q3">Q:</a> How can I access Overseerr outside my home network?
+**A:** The easy and least secure method is to forward an external port (`5055`) on your router to the internal port used by Overseerr (default is TCP `5055`). Visit [Port Forward](http://portforward.com/) for instructions for your particular router. You will then be able to access Overseerr via `http://EXTERNAL-IP-ADDRESS:5055`.
 
 ### User Management
 
