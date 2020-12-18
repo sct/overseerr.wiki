@@ -46,7 +46,7 @@ The most secure method, but also the most inconvenient, is to set up a VPN tunne
 **A:** Availability is based off whether or not it is in Plex only.
 
 #### <a id="requests-q2">Q:</a> I approved a requested movie and radarr didn't search for it!
-**A:** Check your minimum availability in radarr. When an item is added but not available yet no search will be preformed. 
+**A:** Check your minimum availability in radarr. If an added item does not meet the minimum availability, no search will be performed. 
 
 #### <a id="requests-q3">Q:</a> Help! My request still shows unavailable even though it's in Plex!?!
 **A:** Overseerr supports the new Plex Movie or the Legacy Plex Movie agent. Please verify that your library is using the new or legacy agent.
