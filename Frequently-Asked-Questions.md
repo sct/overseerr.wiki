@@ -22,7 +22,7 @@
 **A:** Verify your are running radarr and sonarr v3. Overseerr was developed for v3 and is not currently backward compatible.  
 
 #### <a id="general-q2">Q:</a> How do I keep Overseerr up-to-date?
-**A:** it is recommended that you you use a 3rd party updating mechanism for docker such as [Ouroboros](https://github.com/pyouroboros/ouroboros) or [Watchtower](https://github.com/containrrr/watchtower)
+**A:** It is recommended that you you use a 3rd party updating mechanism for docker such as [Ouroboros](https://github.com/pyouroboros/ouroboros) or [Watchtower](https://github.com/containrrr/watchtower)
 
 ### User Management
 
