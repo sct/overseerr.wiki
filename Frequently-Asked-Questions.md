@@ -41,5 +41,5 @@
 **A:** Check your minimum availability in radarr. When an item is added but not available yet no search will be preformed. 
 
 #### <a id="requests-q3">Q:</a> Help! My request still shows unavailable even though it's in Plex!?!
-**A:** Overseerr only supports the new Plex Movie agent. Please verify that your library is using the new agent.
+**A:** Overseerr supports the new Plex Movie or the Legacy Plex Movie agent. Please verify that your library is using the new or legacy agent.
 
