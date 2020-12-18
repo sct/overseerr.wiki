@@ -1,7 +1,7 @@
 ## Reverse Proxies:
 
 * [LE/SWAG](#leswag)
-* [Traefik (v2)](#traefikv2)
+* [Traefik (v2)](#traefik-v2)
 * [LE/NGINX](#lenginx)
 
 ### LE/SWAG
