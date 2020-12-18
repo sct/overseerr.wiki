@@ -9,6 +9,8 @@
 #### Subdomain
 Place in the `proxy-confs` folder as `overseerr.subdomain.conf`
 
+Example Configuration:
+
 ```
 server {
     listen 443 ssl http2;
@@ -38,6 +40,8 @@ server {
 Add the labels to the Overseerr service in your `docker-compose` file. A basic example for a `docker-compose` file using Traefik can be found [here](https://doc.traefik.io/traefik/user-guides/docker-compose/basic-example/).
 
 #### Subdomain
+
+Example Configuration:
 
 ```
 labels:
