@@ -53,5 +53,5 @@ The most secure method, but also the most inconvenient, is to set up a VPN tunne
 **A:** Check your minimum availability in radarr. If an added item does not meet the minimum availability, no search will be performed. 
 
 #### <a id="requests-q3">Q:</a> Help! My request still shows unavailable even though it's in Plex!?!
-**A:** Overseerr supports the new Plex Movie or the Legacy Plex Movie agent. Please verify that your library is using the new or legacy agent. If you are changing agents, a full metadata refresh will need to be performed. Warning, this can take a long time depending on how many items you have in your movie library. 
+**A:** Overseerr supports the new Plex Movie, Legacy Plex Movie, and the TMDb Movie agent. Please verify that your library is using one of the agents previously listed. If you are changing agents, a full metadata refresh will need to be performed. Caution, this can take a long time depending on how many items you have in your movie library. 
 
