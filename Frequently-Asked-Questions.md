@@ -9,7 +9,8 @@
 
 ## User Management
 * [Why can't I see all my Plex users?](#user-q1)
-* [Is is possible to set user roles in Overseerr?](#user-q2)
+* [Can I create local users in Overseerr?](#user-q2)
+* [Is is possible to set user roles in Overseerr?](#user-q3)
 
 ## Requests
 
@@ -17,6 +18,9 @@
 * [I approved a requested movie and radarr didn't search for it!](#requests-q2)
 * [Help! My request still shows unavailable even though it shows up in plex!?!](#requests-q3)
 
+## Notifications
+
+* [I am getting an SSL error "`routines:ssl3_get_record:wrong`" when sending email notifications to gmail!](#notifications-q1)
 
 ### General
 
@@ -39,9 +43,12 @@ The most secure method, but also the most inconvenient, is to set up a VPN tunne
 ### User Management
 
 #### <a id="user-q1">Q:</a> Why can't I see all my Plex users?
-**A:** Users only appear _after_ they have authenticated with their Plex credentials for the first time. Local users cannot be created at this time.
+**A:** Navigate to your **User List** in Overseerr and click <kbd>Import Users From Plex</kbd> button. 
 
-#### <a id="user-q2">Q:</a> Is is possible to set user roles in Overseerr?
+#### <a id="user-q2">Q:</a> Can I create local users in Overseerr?
+**A:** Not at this time. But it is a planned feature!
+
+#### <a id="user-q3">Q:</a> Is is possible to set user roles in Overseerr?
 **A:** Unfortunately, this is not possible today. It is planned!
 
 ### Requests
@@ -54,4 +61,9 @@ The most secure method, but also the most inconvenient, is to set up a VPN tunne
 
 #### <a id="requests-q3">Q:</a> Help! My request still shows unavailable even though it's in Plex!?!
 **A:** Overseerr supports the new Plex Movie, Legacy Plex Movie, and the TMDb Movie agent. Please verify that your library is using one of the agents previously listed. If you are changing agents, a full metadata refresh will need to be performed. Caution, this can take a long time depending on how many items you have in your movie library. 
+
+### Notifications
+
+#### <a id="notifications-q1">Q:</a> I am getting an SSL error "`routines:ssl3_get_record:wrong`" when sending email notifications to gmail!
+**A:** When setting up your gmail settings use port `465` instead of `587`
 
