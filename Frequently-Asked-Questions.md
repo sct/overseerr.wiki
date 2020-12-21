@@ -54,7 +54,7 @@ The most secure method, but also the most inconvenient, is to set up a VPN tunne
 ### Requests
 
 #### <a id="requests-q1">Q:</a> Why does a request still say unavailable?
-**A:** Availability is based off whether or not it is in Plex only.
+**A:** Availability is based off whether or not it is in Plex only. Currently, there is no state sync with Sonarr and Radarr.
 
 #### <a id="requests-q2">Q:</a> I approved a requested movie and radarr didn't search for it!
 **A:** Check your minimum availability in radarr. If an added item does not meet the minimum availability, no search will be performed. 
