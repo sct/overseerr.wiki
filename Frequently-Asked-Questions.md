@@ -65,5 +65,5 @@ The most secure method, but also the most inconvenient, is to set up a VPN tunne
 ### Notifications
 
 #### <a id="notifications-q1">Q:</a> I am getting an SSL error "`routines:ssl3_get_record:wrong`" when sending email notifications to gmail!
-**A:** When setting up your gmail settings use port `465` instead of `587`
+**A:** When setting up your gmail settings use port `465` instead of `587`.
 
