@@ -6,6 +6,8 @@
 * [How do I keep Overseerr up-to-date?](#general-q2)
 * [How can I access Overseerr outside my home network?](#general-q3)
 * [Overseerr is amazing! But it is not translated in my language yet! Can I help with translations?](#general-q4)
+* [Where can I find the changelog?](#general-q5)
+
 
 ## User Management
 * [Why can't I see all my Plex users?](#user-q1)
@@ -39,6 +41,9 @@ The most secure method, but also the most inconvenient, is to set up a VPN tunne
 
 #### <a id="general-q4">Q:</a> Overseerr is amazing! But it is not translated in my language yet! Can I help with translations?
 **A:** You sure can! We are using Weblate for translations! Check it out [here](https://hosted.weblate.org/engage/overseerr/). If your language is not listed please open an [enhancement request in issues](https://github.com/sct/overseerr/issues/new/choose).
+
+#### <a id="general-q5">Q:</a> Where can I find the changelog?
+**A:** You can find the changelog in the **Settings -> About** page in your instance. You can also find it on github [here](https://github.com/sct/overseerr/releases).
 
 ### User Management
 
