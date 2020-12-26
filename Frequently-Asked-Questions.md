@@ -7,6 +7,7 @@
 * [How can I access Overseerr outside my home network?](#general-q3)
 * [Overseerr is amazing! But it is not translated in my language yet! Can I help with translations?](#general-q4)
 * [Where can I find the changelog?](#general-q5)
+* [Can I make 4k requests?](#general-q6)
 
 
 ## User Management
@@ -22,7 +23,7 @@
 
 ## Notifications
 
-* [I am getting an SSL error "`routines:ssl3_get_record:wrong`" when sending email notifications to gmail!](#notifications-q1)
+* [​I am getting "Username and Password not accepted" when sending email notifications to gmail!​](#notifications-q1)
 
 ### General
 
@@ -44,6 +45,10 @@ The most secure method, but also the most inconvenient, is to set up a VPN tunne
 
 #### <a id="general-q5">Q:</a> Where can I find the changelog?
 **A:** You can find the changelog in the **Settings -> About** page in your instance. You can also find it on github [here](https://github.com/sct/overseerr/releases).
+
+#### <a id="general-q6">Q:</a> Can I make 4k requests?
+**A:** 4k requests are not supported just yet but they will be supported in the future!
+
 
 ### User Management
 
@@ -69,6 +74,6 @@ The most secure method, but also the most inconvenient, is to set up a VPN tunne
 
 ### Notifications
 
-#### <a id="notifications-q1">Q:</a> I am getting an SSL error "`routines:ssl3_get_record:wrong`" when sending email notifications to gmail!
-**A:** When setting up your gmail settings use port `465` instead of `587`.
+#### <a id="notifications-q1">Q:</a> ​I am getting "Username and Password not accepted" when sending email notifications to gmail!​
+**A:** If you have 2-Step Verification enabled on your account you will need to create an app password. More details can be found [here](https://support.google.com/mail/answer/185833).
 
