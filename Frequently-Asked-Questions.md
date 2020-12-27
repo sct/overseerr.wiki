@@ -55,21 +55,21 @@ The most secure method, but also the most inconvenient, is to set up a VPN tunne
 
 **Troubleshooting Steps:**
 
-Check the Overseerr logs for media items that are missing. The logs will contain an error as to why that item is missing. One example would be `errorMessage":"SQLITE_CONSTRAINT: NOT NULL`. This means that the TMDb ID is missing for that item. 
+Check the Overseerr logs for media items that are missing. The logs will contain an error as to why that item could not be matched. One example would be `errorMessage":"SQLITE_CONSTRAINT: NOT NULL`. This means that the TMDb ID is missing for that item. 
 
 1. Verify that you are using one of the agents mentioned above.
 2. Refresh the metadata for just that item.
 3. Run a full scan in Overseerr to see if that item is now matched properly. 
-4. Repeat steps 2 and 3 for each item. If you have a large amount of items missing then a full metadata refresh is recommended for that library.
+4. If the item is now seen by Overseerr then repeat step 2 for each missing item. If you have a large amount of items missing then a full metadata refresh is recommended for that library. Run a full scan on Overseerr after refreshing all unmached items. 
 
 Perform these steps to verify the media item has a guid Overseerr can match.
 
 1. Go to the media item in Plex and **"Get info"** and click on **"View XML"**.
-2. If it does not contain one of the examples below. Verify that you are using one of the agents listed above.
+2. Verify that the media item has the same format of one of the examples below.
 
 **Examples:**
 
-1. TMDB agent `guid="com.plexapp.agents.themoviedb://1705/3/16"`
+1. TMDB agent `guid="com.plexapp.agents.themoviedb://1705"`
 2. The new Plex Movie agent `<Guid id="tmdb://464052"/>`
 3. TheTVDB agent `guid="com.plexapp.agents.thetvdb://78874/1/1"`
 4. Legacy Plex Movie agent `guid="com.plexapp.agents.imdb://tt0765446"`
