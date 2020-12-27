@@ -1,1 +1,1 @@
-## The wiki has moved! Head over to the new [Wiki](https://docs.overseerr.dev/v/docs/)!
+## The wiki has moved! Head over to the new [Documentation Site](https://docs.overseerr.dev/v/docs/)!
