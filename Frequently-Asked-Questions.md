@@ -55,7 +55,7 @@ The most secure method, but also the most inconvenient, is to set up a VPN tunne
 
 **Troubleshooting Steps:**
 
-Check the Overseerr logs for media items that are missing. The logs will contain an error as to why that item could not be matched. One example would be `errorMessage":"SQLITE_CONSTRAINT: NOT NULL`. This means that the TMDb ID is missing for that item. 
+Check the Overseerr logs for media items that are missing. The logs will contain an error as to why that item could not be matched. One example might be `errorMessage":"SQLITE_CONSTRAINT: NOT NULL`. This means that the TMDb ID is missing for that item. 
 
 1. Verify that you are using one of the agents mentioned above.
 2. Refresh the metadata for just that item.
